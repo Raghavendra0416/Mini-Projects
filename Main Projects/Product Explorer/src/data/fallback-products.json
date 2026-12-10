@@ -125,5 +125,226 @@
         "category": "Sports",
         "price": 79.99,
         "rating": 4.6
+    },
+    {
+        "id": "electronics-smart-watch",
+        "name": "Smart Fitness Watch",
+        "category": "Electronics",
+        "price": 119.99,
+        "rating": 4.6
+    },
+    {
+        "id": "electronics-power-bank",
+        "name": "Fast-Charging Power Bank",
+        "category": "Electronics",
+        "price": 35.99,
+        "rating": 4.4
+    },
+    {
+        "id": "electronics-webcam-hd",
+        "name": "1080p HD Webcam",
+        "category": "Electronics",
+        "price": 44.5
+    },
+    {
+        "id": "home-scented-candle",
+        "name": "Soy Wax Scented Candle",
+        "category": "Home",
+        "price": 18.5,
+        "rating": 4.5
+    },
+    {
+        "id": "home-bamboo-cutting-board",
+        "name": "Bamboo Cutting Board",
+        "category": "Home",
+        "price": 24.99,
+        "rating": 4.7
+    },
+    {
+        "id": "home-air-purifier",
+        "name": "Compact Air Purifier",
+        "category": "Home",
+        "price": 84.99
+    },
+    {
+        "id": "books-cooking-basics",
+        "name": "Everyday Cooking Basics",
+        "category": "Books",
+        "price": 21.99,
+        "rating": 4.6
+    },
+    {
+        "id": "books-scifi-anthology",
+        "name": "Echoes of the Void",
+        "category": "Books",
+        "price": 15.5
+    },
+    {
+        "id": "books-design-systems",
+        "name": "Modern Web Design Systems",
+        "category": "Books",
+        "price": 34.0,
+        "rating": 4.8
+    },
+    {
+        "id": "apparel-cotton-hoodie",
+        "name": "Classic Cotton Hoodie",
+        "category": "Apparel",
+        "price": 48.0,
+        "rating": 4.5
+    },
+    {
+        "id": "apparel-polarized-sunglasses",
+        "name": "Polarized Sunglasses",
+        "category": "Apparel",
+        "price": 29.99
+    },
+    {
+        "id": "apparel-running-socks",
+        "name": "Cushioned Running Socks (3-Pack)",
+        "category": "Apparel",
+        "price": 16.5,
+        "rating": 4.3
+    },
+    {
+        "id": "sports-resistance-bands",
+        "name": "Resistance Band Set",
+        "category": "Sports",
+        "price": 19.99,
+        "rating": 4.6
+    },
+    {
+        "id": "sports-jump-rope",
+        "name": "Weighted Speed Jump Rope",
+        "category": "Sports",
+        "price": 14.99,
+        "rating": 4.2
+    },
+    {
+        "id": "sports-foam-roller",
+        "name": "High-Density Foam Roller",
+        "category": "Sports",
+        "price": 26.5
+    },
+    {
+        "id": "electronics-noise-cancelling-earbuds",
+        "name": "Noise-Cancelling Earbuds",
+        "category": "Electronics",
+        "price": 74.99,
+        "rating": 4.5
+    },
+    {
+        "id": "electronics-laptop-stand",
+        "name": "Aluminum Laptop Stand",
+        "category": "Electronics",
+        "price": 32.99,
+        "rating": 4.7
+    },
+    {
+        "id": "electronics-smart-plug",
+        "name": "Wi-Fi Smart Plug (2-Pack)",
+        "category": "Electronics",
+        "price": 19.99
+    },
+    {
+        "id": "electronics-external-ssd",
+        "name": "1TB Portable External SSD",
+        "category": "Electronics",
+        "price": 94.5,
+        "rating": 4.8
+    },
+    {
+        "id": "home-french-press",
+        "name": "Glass French Press",
+        "category": "Home",
+        "price": 28.5,
+        "rating": 4.6
+    },
+    {
+        "id": "home-memory-foam-pillow",
+        "name": "Ergonomic Memory Foam Pillow",
+        "category": "Home",
+        "price": 42.0,
+        "rating": 4.4
+    },
+    {
+        "id": "home-digital-kitchen-scale",
+        "name": "Digital Kitchen Scale",
+        "category": "Home",
+        "price": 16.99
+    },
+    {
+        "id": "home-linen-apron",
+        "name": "Washed Linen Kitchen Apron",
+        "category": "Home",
+        "price": 29.5,
+        "rating": 4.5
+    },
+    {
+        "id": "books-focus-workbook",
+        "name": "Deep Work & Focus Workbook",
+        "category": "Books",
+        "price": 18.99,
+        "rating": 4.6
+    },
+    {
+        "id": "books-historical-fiction",
+        "name": "The Clockmaker's Secret",
+        "category": "Books",
+        "price": 14.5
+    },
+    {
+        "id": "books-astronomy-atlas",
+        "name": "Night Sky Astronomy Atlas",
+        "category": "Books",
+        "price": 27.99,
+        "rating": 4.9
+    },
+    {
+        "id": "apparel-denim-jacket",
+        "name": "Vintage Wash Denim Jacket",
+        "category": "Apparel",
+        "price": 68.0,
+        "rating": 4.6
+    },
+    {
+        "id": "apparel-leather-wallet",
+        "name": "Slim RFID Leather Wallet",
+        "category": "Apparel",
+        "price": 31.5
+    },
+    {
+        "id": "apparel-running-cap",
+        "name": "Breathable Running Cap",
+        "category": "Apparel",
+        "price": 19.99,
+        "rating": 4.3
+    },
+    {
+        "id": "sports-kettlebell",
+        "name": "Cast Iron Kettlebell (12kg)",
+        "category": "Sports",
+        "price": 38.99,
+        "rating": 4.7
+    },
+    {
+        "id": "sports-gym-duffel",
+        "name": "Waterproof Gym Duffel Bag",
+        "category": "Sports",
+        "price": 46.5
+    },
+    {
+        "id": "sports-pullup-bar",
+        "name": "Doorway Pull-Up Bar",
+        "category": "Sports",
+        "price": 34.99,
+        "rating": 4.4
+    },
+    {
+        "id": "electronics-wireless-charger",
+        "name": "Qi Wireless Charging Pad",
+        "category": "Electronics",
+        "price": 24.99,
+        "rating": 4.5
     }
 ]

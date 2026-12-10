@@ -3,12 +3,12 @@
 
 ---
 
-## 🎯 Goal
+## Goal
 Upgrade the Product Explorer from hardcoded constants to an interactive, URL-driven catalogue with debounced search, request cancellation (`AbortController`), and browser history navigation (`pushState`, `replaceState`, and `popstate`).
 
 ---
 
-## 📋 Implementation Tasks
+## Implementation Tasks
 
 ### 1. Native UI Controls
 * Replace the hardcoded filter constants in `main.js` with labelled native HTML controls:

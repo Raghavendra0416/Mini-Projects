@@ -3,16 +3,21 @@ import { searchByProducts, filterByCategory, sortByProducts } from "./domain/pro
 import { renderProductList } from "./ui/productList.js";
 import { toggleFavourite, isFavourite } from "./domain/favouriteActions.js"
 import { syncFavButton } from "./ui/favButton.js";
-import { fetchProducts } from "./api/productsApi.js";
+import { limitFetchedData } from "./api/productsApi.js";
 import { paintLoading, paintError } from "./ui/requestState.js";
+import { renderPageNumbers } from "./ui/renderPages.js";
 
 
 let products = [];
+let pages;
 let loadingState = "loading";
 async function getProducts() {
     loadingState = "loading";
     try {
-        products = await fetchProducts();
+        // products = await fetchProducts();
+        const data = await limitFetchedData(2);
+        products = data.displayedProducts;
+        pages = data.pages;
         loadingState = "success";
     } catch (err) {
         console.log('Error fetching fetchProducts function:', err.message);
@@ -104,6 +109,8 @@ async function initializeApp() {
 
     renderFilterOptions();
     updateProducts();
+    renderPageNumbers(pages);
 }
 
 initializeApp();
+
