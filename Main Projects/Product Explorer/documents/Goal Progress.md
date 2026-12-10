@@ -49,7 +49,7 @@ The goal is complete when supported sort values are consistent, controls hydrate
 
 
 ---------
-# Product Explorer — Remaining Work
+### Remaining Work
 
 - [ ] **1. Lock in sort options and keyboard focus**
   - Pick exact names for sort choices (e.g., `name-asc`, `price-asc`, `price-desc`, `rating-desc`) so the HTML dropdown, JavaScript, and URL all match.
