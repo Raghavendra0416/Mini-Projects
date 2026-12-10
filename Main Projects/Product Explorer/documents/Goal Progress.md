@@ -50,26 +50,26 @@ The goal is complete when supported sort values are consistent, controls hydrate
 
 ---------
 Here is a simple breakdown of what is left to finish your Product Explorer app, in the order you should tackle it:
- * 1. Lock in your sort options and keyboard focus
+  1. Lock in your sort options and keyboard focus
    * Pick exact names for your sort choices (like name-asc, price-asc, price-desc, rating-desc) so your HTML dropdown, your JavaScript code, and the URL all use the exact same values.
    * Decide on a default fallback if a sort value is blank or invalid.
    * Add :focus-visible styles in your CSS so people navigating with a keyboard can clearly see what is selected.
- * 2. Finish the pagination UI
+  2. Finish the pagination UI
    * Add a summary text showing the total results and current page (for example, "Page 1 of 5 (48 results)").
    * Make sure the Previous, Next, and numbered buttons are disabled or locked properly when you are on the first page, last page, or have 0 results.
- * 3. Build the URL helper (src/state/urlState.js)
+  3. Build the URL helper (src/state/urlState.js)
    * Write functions to read and write q (search), category, sort, and page in the browser's address bar using URLSearchParams.
    * Automatically default to page 1 if the page number in the URL is missing or invalid.
    * Update the address bar without refreshing the page.
- * 4. Load the app state from the URL (main.js)
+  4. Load the app state from the URL (main.js)
    * Keep search, category, sort, and page together in one single state object.
    * When the page first opens (after products and categories load), read the URL and pre-fill the search box, dropdowns, and page number before rendering the products.
    * Fall back safely to defaults if the URL contains a category or sort option that doesn't exist.
- * 5. Hook up browser history (Back/Forward buttons)
+  5. Hook up browser history (Back/Forward buttons)
    * When the user changes the category, sort, or page, use pushState so the browser's Back button can undo it.
    * Whenever the user changes the search, category, or sort, automatically reset them back to Page 1.
    * Listen for the popstate event so clicking the browser's Back or Forward button restores the right controls and products without adding a duplicate history entry.
- * 6. Add a typing delay for search (src/utils/debounce.js)
+  6. Add a typing delay for search (src/utils/debounce.js)
    * Write a debounce(fn, delay) function so the app waits a split second after the user stops typing before filtering and updating the URL.
    * Use replaceState for search updates so the user's Back button doesn't get flooded with every single letter they typed.
    * Keep category, sort, and page clicks instant (no delay).
