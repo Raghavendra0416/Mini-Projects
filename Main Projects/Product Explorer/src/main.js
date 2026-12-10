@@ -3,21 +3,20 @@ import { searchByProducts, filterByCategory, sortByProducts } from "./domain/pro
 import { renderProductList } from "./ui/productList.js";
 import { toggleFavourite, isFavourite } from "./domain/favouriteActions.js"
 import { syncFavButton } from "./ui/favButton.js";
-import { limitFetchedData } from "./api/productsApi.js";
+import { fetchProducts } from "./api/productsApi.js";
 import { paintLoading, paintError } from "./ui/requestState.js";
 import { renderPageNumbers } from "./ui/renderPages.js";
 
 
 let products = [];
-let pages;
+const pageSize = 10;
+let currentPage = 1;
 let loadingState = "loading";
 async function getProducts() {
     loadingState = "loading";
     try {
         // products = await fetchProducts();
-        const data = await limitFetchedData(2);
-        products = data.displayedProducts;
-        pages = data.pages;
+        products = await fetchProducts();
         loadingState = "success";
     } catch (err) {
         console.log('Error fetching fetchProducts function:', err.message);
@@ -72,8 +71,15 @@ function updateProducts() {
     result = filterByCategory(result, category);
     // 3. Sort
     result = sortByProducts(result, sortKey);
-    // Render final results
-    renderProductList(result, productsContainer);
+    const pageCount = Math.ceil(result.length / pageSize);
+    currentPage = pageCount === 0 ? 1 : Math.min(currentPage, pageCount);
+    const start = (currentPage - 1) * pageSize;
+    renderProductList(result.slice(start, start + pageSize), productsContainer);
+    renderPageNumbers(pageCount, currentPage, (page) => {
+        if (page < 1 || page > pageCount || page === currentPage) return;
+        currentPage = page;
+        updateProducts();
+    });
 }
 
 
@@ -91,7 +97,10 @@ function handleFav(e) {
 }
 
 // Event Listners
-myForm.addEventListener("input", updateProducts);
+myForm.addEventListener("input", () => {
+    currentPage = 1;
+    updateProducts();
+});
 productsContainer.addEventListener("click", handleFav);
 
 // Initial rendering
@@ -109,7 +118,6 @@ async function initializeApp() {
 
     renderFilterOptions();
     updateProducts();
-    renderPageNumbers(pages);
 }
 
 initializeApp();
