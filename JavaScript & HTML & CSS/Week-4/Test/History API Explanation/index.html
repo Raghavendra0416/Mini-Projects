@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History API Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>My E-Commerce Store</h1>
+        <nav>
+            <button data-link="/">Home</button>
+            <button data-link="/products">Products</button>
+            <button data-link="/about">About</button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="browser-controls">
+            <button id="back-btn">← Back</button>
+            <button id="forward-btn">Forward →</button>
+        </div>
+
+        <p class="current-url">
+            Current URL: <span id="url-display"></span>
+        </p>
+
+        <section id="app">
+            <!-- JavaScript renders the content here -->
+        </section>
+    </main>
+</body>
+
+</html>
